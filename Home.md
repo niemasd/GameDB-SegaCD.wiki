@@ -4,7 +4,7 @@
 | :------: | :------: | :------------------------------------ |
 | `0x0000` | `0x000F` | Unknown                               |
 | `0x0010` | `0x001F` | System ID - Disc ID<sup>1</sup>       |
-| `0x0020` | `0x002A` | System ID - Disc Volume ID(Label)     |
+| `0x0020` | `0x002A` | System ID - Disc Volume ID (Label)    |
 | `0x002B` | `0x002B` | System ID - Always `0x00`(?)          |
 | `0x002C` | `0x002D` | System ID - Volume Version (`0x0100`) |
 | `0x002E` | `0x002F` | System ID - CD-ROM (`0x0001`)         |
